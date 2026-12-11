@@ -1,0 +1,10 @@
+Usage:
+    logger <file>
+    logger <file> <level>
+    logger --help
+
+Level:
+    INFO
+    WARNING
+    ERROR
+    UNKNOWN
