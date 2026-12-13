@@ -8,7 +8,7 @@
 
 #include "log_analyzer.hpp"
 
-int main(int argc, char* argv[]) try {
+int main(int argc, char* argv[]) try { 
     Arguments args;
     args = parseArguments(argc, argv);
 

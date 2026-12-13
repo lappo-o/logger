@@ -3,6 +3,7 @@
 #include <fstream>
 #include <vector>
 #include <string>
+#include <filesystem>
 
 #include "log_analyzer.hpp"
 
@@ -72,6 +73,16 @@ bool loadLogs(
     const std::string& path,
     std::unordered_map<LogLevel, std::vector<std::string>>& messages
 ) {
+    if (!std::filesystem::exists(path)) {
+        std::cerr << "path not exist: " << path <<'\n';
+        return false;
+    }
+    
+    if (!std::filesystem::is_regular_file(path)) {
+        std::cerr << path << " is not a regular file\n";
+        return false;
+    }
+    
     std::ifstream logs(path);
     if (!logs.is_open()) {
         return false;
