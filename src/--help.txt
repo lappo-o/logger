@@ -1,7 +1,7 @@
 Usage:
-    logger <file>
-    logger <file> <level>
-    logger --help
+    ./build/logger.exe <file>
+    ./build/logger.exe <file> <level>
+    ./build/logger.exe --help
 
 Level:
     INFO
